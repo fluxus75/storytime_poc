@@ -1,0 +1,38 @@
+{
+  "story_id": "tiger_persimmon_kr_v1",
+  "title": "호랑이와 곶감",
+  "language": "ko-KR",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "role": "narration",
+      "speaker_type": "AI",
+      "character_voice_id": "narr01",
+      "text": "호랑이는 산 아래 집으로 살금살금 내려갔어요. 문틈으로 소리가 들렸어요",
+      "ai_audio_url": "/audio/ai/narration/scene1.mp3"
+    },
+    {
+      "scene_id": 2,
+      "role": "mother",
+      "speaker_type": "AI",
+      "character_voice_id": "mother01",
+      "text": "우리 아가~ 울지 마~ 울면 호랑이 온다~",
+      "ai_audio_url": "/audio/ai/mother/scene2.mp3"
+    },
+    {
+      "scene_id": 3,
+      "role": "tiger",
+      "speaker_type": "USER",
+      "character_voice_id": "tiger01",
+      "text": "헉! 나를 무서워하지도 않아? 이 집 아기는 용감하군!"
+    },
+    {
+      "scene_id": 4,
+      "role": "narration",
+      "speaker_type": "AI",
+      "character_voice_id": "narr01",
+      "text": "그때 엄마가 다시 말했어요.",
+      "ai_audio_url": "/audio/ai/narration/scene4.mp3"
+    }
+  ]
+}
